@@ -114,7 +114,17 @@ fetch('https://api.github.com/users/hiteshchoudhary')
 
 
 
+/*
+The main concept to remember
+- Promise: Represents the eventual result of an asynchronous operation.
+- async: Makes a function return a Promise.
+- await: Waits for a Promise to settle and gives you its resolved value or throws its rejection reason.
 
+
+4. What is await?
+await tells JavaScript to wait for a Promise to settle before continuing execution inside that async function.
+
+*/
 
 
 
